@@ -1,5 +1,6 @@
 use crownui::AppConfig;
 use crownui::kit::{INTER_FAMILY, inter_font};
+use crownui::prelude::TRANSPARENT;
 
 const APP_ID: &str = "crownos-process-monitor";
 const TITLE: &str = "Process Monitor";
@@ -12,5 +13,6 @@ pub fn app_config() -> AppConfig {
         .app_id(APP_ID)
         .size(INITIAL_SIZE.0, INITIAL_SIZE.1)
         .min_size(MIN_SIZE.0, MIN_SIZE.1)
+        .clear_color(TRANSPARENT)
         .font(inter_font().to_vec(), Some(INTER_FAMILY))
 }
